@@ -1,0 +1,58 @@
+[
+  {
+    "id": "addon_extra_toum",
+    "name_ar": "علبة مثومة شاورمجي إضافية",
+    "name_en": "Extra Original Toum Cup",
+    "price": 0.25,
+    "category": "sauces"
+  },
+  {
+    "id": "addon_extra_spicy_toum",
+    "name_ar": "علبة مثومة حارة بالشطة",
+    "name_en": "Extra Spicy Shatta Toum",
+    "price": 0.25,
+    "category": "sauces"
+  },
+  {
+    "id": "addon_pomegranate_dip",
+    "name_ar": "علبة دبس رمان مركز",
+    "name_en": "Pomegranate Molasses Dip",
+    "price": 0.25,
+    "category": "sauces"
+  },
+  {
+    "id": "addon_melted_cheese",
+    "name_ar": "إضافة جبنة موزاريلا ذائبة داخل الساندويش",
+    "name_en": "Add Melted Mozzarella Cheese Inside Wrap",
+    "price": 0.35,
+    "category": "upgrades"
+  },
+  {
+    "id": "addon_extra_fries",
+    "name_ar": "سيرفيس بطاطا مقلية إضافي",
+    "name_en": "Extra Seasoned French Fries",
+    "price": 0.80,
+    "category": "sides"
+  },
+  {
+    "id": "addon_extra_pickles",
+    "name_ar": "علبة مخلل لفت وخيار مشكل",
+    "name_en": "Extra Mixed Pickles Cup",
+    "price": 0.35,
+    "category": "sides"
+  },
+  {
+    "id": "addon_cold_pepsi",
+    "name_ar": "كانز بيبسي مثلج 330 مل",
+    "name_en": "Chilled Pepsi Can 330ml",
+    "price": 0.50,
+    "category": "drinks"
+  },
+  {
+    "id": "addon_cold_ayran",
+    "name_ar": "لبن شنينة / عيران بلدي بارد",
+    "name_en": "Cold Fresh Ayran Yogurt",
+    "price": 0.50,
+    "category": "drinks"
+  }
+]

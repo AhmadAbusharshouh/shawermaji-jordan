@@ -1,0 +1,63 @@
+{
+  "whatsapp": {
+    "phoneNumber": "962785588115",
+    "internationalCode": "+962",
+    "defaultGreeting_ar": "مرحباً مطعم شاورمجي 🌯 أرغب في تأكيد طلبي التالي من الموقع:",
+    "defaultGreeting_en": "Hello Shawermaji 🌯 I would like to place the following order from the website:",
+    "orderFormat": {
+      "header_ar": "📋 *تفاصيل الطلب من موقع شاورمجي:*",
+      "header_en": "📋 *Order Details from Shawermaji Web App:*",
+      "itemTemplate_ar": "• {qty}x {name} ({price} د.أ) {customizations}",
+      "itemTemplate_en": "• {qty}x {name} ({price} JOD) {customizations}",
+      "branch_ar": "📍 *الفرع المختار:* {branchName}",
+      "branch_en": "📍 *Selected Branch:* {branchName}",
+      "fulfillment_ar": "🚚 *طريقة الاستلام:* {orderType}",
+      "fulfillment_en": "🚚 *Fulfillment:* {orderType}",
+      "customerName_ar": "👤 *الاسم:* {customerName}",
+      "customerName_en": "👤 *Name:* {customerName}",
+      "customerPhone_ar": "📱 *رقم الهاتف:* {customerPhone}",
+      "customerPhone_en": "📱 *Phone:* {customerPhone}",
+      "customerAddress_ar": "🏠 *عنوان التوصيل:* {customerAddress}",
+      "customerAddress_en": "🏠 *Delivery Address:* {customerAddress}",
+      "notes_ar": "📝 *ملاحظات خاصة:* {notes}",
+      "notes_en": "📝 *Special Notes:* {notes}",
+      "total_ar": "💰 *المجموع الكلي:* {total} د.أ",
+      "total_en": "💰 *Total Amount:* {total} JOD"
+    }
+  },
+  "branches": [
+    {
+      "id": "university_st",
+      "name_ar": "فرع شارع الجامعة (الفرع الرئيسي)",
+      "name_en": "University Street (Main Branch)",
+      "whatsapp": "962785588115",
+      "phone": "0785588115"
+    },
+    {
+      "id": "amman_complex",
+      "name_ar": "فرع مجمع عمان الجديد",
+      "name_en": "New Amman Complex Branch",
+      "whatsapp": "962789007711",
+      "phone": "0789007711"
+    },
+    {
+      "id": "hashimi_st",
+      "name_ar": "فرع شارع الهاشمي",
+      "name_en": "Al-Hashimi Street Branch",
+      "whatsapp": "962787099920",
+      "phone": "0787099920"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "cod",
+      "name_ar": "الدفع نقد عند الاستلام (كاش)",
+      "name_en": "Cash on Delivery (COD)"
+    },
+    {
+      "id": "cliq",
+      "name_ar": "دفع إلكتروني فوري عبر كليك (CliQ)",
+      "name_en": "Instant Mobile Payment via CliQ"
+    }
+  ]
+}

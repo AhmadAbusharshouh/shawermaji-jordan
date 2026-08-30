@@ -1,0 +1,57 @@
+[
+  {
+    "id": "rev_01",
+    "author_ar": "طارق عبيدات",
+    "author_en": "Tariq Obeidat",
+    "rating": 5,
+    "date": "منذ 3 أيام",
+    "comment_ar": "أفضل وجبة شاورما عربي في إربد بدون منازع! الشراك مقمر صح والمثومة طعمها أصلي بدون أي زناخة، والسدر العائلي بيبيض الوجه.",
+    "comment_en": "Hands down the best Arabic shawarma meal in Irbid! The saj is perfectly toasted, the toum is authentic, and their family platter is generous.",
+    "source": "Google Maps & Facebook",
+    "branch_ar": "فرع شارع الجامعة"
+  },
+  {
+    "id": "rev_02",
+    "author_ar": "ديما الروسان",
+    "author_en": "Dima Al-Rousan",
+    "rating": 5,
+    "date": "منذ أسبوع",
+    "comment_ar": "كعكة شاورمجي مع الجبنة الذائبة اختراع خرافي! خدمة سريعة والتوصيل وصل الأكل ساخن ومقرمش كأننا بالمطعم.",
+    "comment_en": "The sesame ka'ak with melted cheese is an incredible creation! Fast service, and delivery arrived steaming hot and crispy.",
+    "source": "Talabat Jordan",
+    "branch_ar": "فرع شارع الهاشمي"
+  },
+  {
+    "id": "rev_03",
+    "author_ar": "حمزة البطاينة",
+    "author_en": "Hamza Bataineh",
+    "rating": 5,
+    "date": "منذ أسبوعين",
+    "comment_ar": "سدر الـ 5 أشخاص دايماً خيارنا الأول في جمعات الشباب. بطاطا وفيرة، بهارات متوازنة، والمثومة الحارة إدمان.",
+    "comment_en": "The 5-person sder is always our top pick for gatherings. Generous fries, balanced spices, and the spicy toum is addictive.",
+    "source": "Facebook Reviews",
+    "branch_ar": "فرع مجمع عمان الجديد"
+  },
+  {
+    "id": "rev_04",
+    "author_ar": "سارة الخصاونة",
+    "author_en": "Sara Khasawneh",
+    "rating": 5,
+    "date": "منذ شهر",
+    "comment_ar": "نظافة ممتازة وتتبيلة اللحم والدجاج راقية جداً. وجبة الإيطالي عندهم طعمها فريد ومختلف عن أي مكان تاني.",
+    "comment_en": "Super clean, and the meat and chicken seasoning is exquisite. The Italian shawarma meal is unique and full of flavor.",
+    "source": "Google Maps",
+    "branch_ar": "فرع شارع الجامعة"
+  },
+  {
+    "id": "rev_05",
+    "author_ar": "عمر الشبول",
+    "author_en": "Omar Shboul",
+    "rating": 5,
+    "date": "منذ شهرين",
+    "comment_ar": "من سنوات وأنا زبون دائم عند شاورمجي، الثبات في الجودة والنكهة هو سر نجاحهم. أنصح بتجربة الشاورما مع دبس الرمان.",
+    "comment_en": "I've been a regular customer for years; consistent quality and taste are their secret. Highly recommend the shawarma with pomegranate glaze.",
+    "source": "Facebook Reviews",
+    "branch_ar": "فرع شارع الهاشمي"
+  }
+]

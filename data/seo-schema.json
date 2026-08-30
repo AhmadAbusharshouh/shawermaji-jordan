@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FastFoodRestaurant",
+      "@id": "https://shawarmaje.jo/#restaurant",
+      "name": "مطعم شاورمجي | Shawermaji Jordan",
+      "alternateName": ["شاورمجي", "Shawarmaje", "Shawermaji Irbid"],
+      "image": [
+        "https://shawarmaje.jo/images/og-shawarmaje-banner.jpg",
+        "https://shawarmaje.jo/images/logo/shawarmaje-logo.png"
+      ],
+      "url": "https://shawarmaje.jo",
+      "telephone": "+962785588115",
+      "priceRange": "$$",
+      "servesCuisine": [
+        "Middle Eastern",
+        "Shawarma",
+        "Fast Food",
+        "Arabic Cuisine",
+        "Street Food"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "University Street, Al-Joud Alley",
+        "addressLocality": "Irbid",
+        "addressRegion": "Irbid Governorate",
+        "addressCountry": "JO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 32.5404,
+        "longitude": 35.8506
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "03:30"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.3",
+        "bestRating": "5",
+        "reviewCount": "5250"
+      },
+      "potentialAction": {
+        "@type": "OrderAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/962785588115?text=مرحبا_أرغب_بالطلب_من_شاورمجي",
+          "inLanguage": ["ar", "en"],
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        },
+        "deliveryMethod": "http://purl.org/goodrelations/v1#DeliveryModeOwnFleet"
+      }
+    }
+  ]
+}

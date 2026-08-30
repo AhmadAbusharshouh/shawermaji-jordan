@@ -1,0 +1,53 @@
+{
+  "heroVideo": {
+    "title_ar": "حلق قشرة السيخ الذهبية والمثومة المقرمشة",
+    "title_en": "The Golden Spit Slice & Crisp Press",
+    "poster": "/images/videos/hero_rotisserie_spit.webp",
+    "videoSrc": "/videos/shawarmaje_spit_sizzle.mp4",
+    "loop": true,
+    "muted": true,
+    "autoplay": true
+  },
+  "reels": [
+    {
+      "id": "reel_01",
+      "title_ar": "غطسة المثومة والشطة الحارة 🧄🔥",
+      "title_en": "The Signature Toum & Shatta Dip 🧄🔥",
+      "views": "145K",
+      "likes": "12.4K",
+      "thumbnail": "/images/videos/reel_toum_dip.webp",
+      "tag_ar": "قرمشة وغمس",
+      "tag_en": "Dip & Crunch"
+    },
+    {
+      "id": "reel_02",
+      "title_ar": "سدر الـ 5 أشخاص لجمعات العيلة والشباب 👨‍👩‍👧‍👦",
+      "title_en": "The 5-Person Family Feast Sder 👨‍👩‍👧‍👦",
+      "views": "210K",
+      "likes": "18.9K",
+      "thumbnail": "/images/videos/reel_family_sder.webp",
+      "tag_ar": "سدور العيلة",
+      "tag_en": "Family Sder"
+    },
+    {
+      "id": "reel_03",
+      "title_ar": "كعكة شاورمجي بالسمسم والجبنة السايحة 🧀",
+      "title_en": "Sesame Ka'akeh with Melted Cheese 🧀",
+      "views": "98K",
+      "likes": "8.7K",
+      "thumbnail": "/images/videos/reel_kaak_cheese.webp",
+      "tag_ar": "توقيع شاورمجي",
+      "tag_en": "Signature"
+    },
+    {
+      "id": "reel_04",
+      "title_ar": "صوت كبسة الصاج وقرمشة السكين 🔪✨",
+      "title_en": "ASMR Toasted Press & Knife Crunch 🔪✨",
+      "views": "320K",
+      "likes": "27.1K",
+      "thumbnail": "/images/videos/reel_press_asmr.webp",
+      "tag_ar": "صوت القرمشة",
+      "tag_en": "ASMR Crunch"
+    }
+  ]
+}

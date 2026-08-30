@@ -1,0 +1,32 @@
+[
+  {
+    "q_ar": "ما هي ساعات العمل في فروع مطعم شاورمجي؟",
+    "q_en": "What are the working hours across Shawermaji branches?",
+    "a_ar": "تفتح فروعنا يومياً من الساعة 9:00 صباحاً وحتى 3:30 فجراً (وفي أيام العطل ونهاية الأسبوع حتى 4:00 فجراً) لتلبية رغباتكم في وجبات الغداء والعشاء والسهرات.",
+    "a_en": "Our branches are open daily from 9:00 AM until 3:30 AM (and until 4:00 AM on weekends/Thursdays) for lunch, dinner, and late-night cravings."
+  },
+  {
+    "q_ar": "كيف يمكنني الطلب عبر الموقع بدون عمولة؟",
+    "q_en": "How can I order online without aggregator markups?",
+    "a_ar": "يمكنك ببساطة اختيار وجباتك المفضلة وإضافتها إلى السلة، ثم الضغط على زر 'إرسال الطلب عبر الواتساب' ليتم تحويل طلبك مباشرة إلى الفرع الأقرب إليك دون أي رسوم إضافية.",
+    "a_en": "Simply select your favorite meals, add them to your cart, and click 'Send Order via WhatsApp' to submit your order directly to the nearest branch with zero markups."
+  },
+  {
+    "q_ar": "ما هي طرق الدفع المتاحة لدى شاورمجي؟",
+    "q_en": "What payment methods are accepted?",
+    "a_ar": "نقبل الدفع نقداً عند الاستلام (كاش) لطلبات التوصيل والاستلام، بالإضافة إلى الدفع الإلكتروني الفوري عبر خدمة كليك (CliQ) والبطاقات المصرفية داخل الفروع.",
+    "a_en": "We accept Cash on Delivery (COD), instant mobile transfers via CliQ, and debit/credit cards at all our branch counters."
+  },
+  {
+    "q_ar": "هل تتوفر سدور عائلية مناسبة للجمعات والمناسبات الكبيرة؟",
+    "q_en": "Do you offer family platters and catering sdoor for parties?",
+    "a_ar": "نعم! لدينا تشكيلة واسعة من سدور الشاورما العائلية تبدأ من سدر 3 أشخاص وحتى سدر 10 أشخاص ملكي مجهز بقطع الشاورما، جبل بطاطا، وتشكيلة كاملة من المثومة والمخللات.",
+    "a_en": "Yes! We offer grand party sdoor ranging from 3-person platters to 10-person royal feasts, loaded with sliced shawarma rolls, colossal fries, and all dipping sauces."
+  },
+  {
+    "q_ar": "ما هي مناطق التوصيل المشمولة في إربد؟",
+    "q_en": "Which delivery areas are covered in Irbid?",
+    "a_ar": "يغطي أسطول التوصيل لدينا كافة أحياء مدينة إربد وضواحيها (شارع الجامعة، الحي الشرقي، الحي الجنوبي، حكما، بيت راس، دوار الثقافة، مجمع عمان الجديد والقرى المجاورة).",
+    "a_en": "Our delivery fleet covers all districts of Irbid and surrounding neighborhoods (University St, East & South Districts, Hakama, Beit Ras, Thaqafa Circle, New Amman Hub, and nearby areas)."
+  }
+]

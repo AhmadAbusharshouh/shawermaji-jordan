@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "name_ar": "شاورمجي",
+    "name_en": "Shawarmaje",
+    "legal_name": "Shawermaji Jordan",
+    "slogan_ar": "أصل الشاورما والجودة العالية",
+    "slogan_en": "The Origin of Authentic Shawarma",
+    "currency": "JOD",
+    "currency_symbol_ar": "د.أ",
+    "cuisine": "Levantine Shawarma & Fast Casual",
+    "established": 2018,
+    "rating": 4.3,
+    "review_count": 5250
+  },
+  "contact": {
+    "unified_hotline": "+962785588115",
+    "primary_whatsapp": "+962785588115",
+    "whatsapp_display": "0785588115",
+    "email": "info@shawermaji.jo",
+    "facebook": "https://www.facebook.com/Shawarmaje/",
+    "instagram": "https://www.instagram.com/shawermaji.jo/"
+  },
+  "branches": [
+    {
+      "id": "university_st",
+      "name_ar": "فرع شارع الجامعة (الفرع الرئيسي)",
+      "name_en": "University Street (Main Branch)",
+      "city": "Irbid",
+      "address_ar": "شارع الجامعة - دخلة فندق الجود - إربد",
+      "address_en": "University Street, Al-Joud Hotel Alley, Irbid",
+      "landmark": "Near Yarmouk University",
+      "phones": ["0785588115", "0799284428"],
+      "whatsapp": "+962785588115",
+      "coordinates": {
+        "lat": 32.5404,
+        "lng": 35.8506
+      },
+      "hours_ar": "يومياً من 9:00 صباحاً حتى 3:00 فجراً (الخميس حتى 4:00 فجراً)",
+      "hours_en": "Daily 9:00 AM - 3:00 AM (Thursday till 4:00 AM)",
+      "google_maps_url": "https://maps.google.com/?q=32.5404,35.8506"
+    },
+    {
+      "id": "amman_complex",
+      "name_ar": "فرع مجمع عمان الجديد",
+      "name_en": "New Amman Terminal Branch",
+      "city": "Irbid",
+      "address_ar": "مجمع عمان الجديد - بالقرب من دوار الطيارة - إربد",
+      "address_en": "New Amman Complex, Near Al-Tayyara Circle, Irbid",
+      "landmark": "Al-Tayyara Circle / New Amman Hub",
+      "phones": ["0789007711", "0796777660"],
+      "whatsapp": "+962789007711",
+      "coordinates": {
+        "lat": 32.5305,
+        "lng": 35.8572
+      },
+      "hours_ar": "يومياً من 9:00 صباحاً حتى 3:30 فجراً",
+      "hours_en": "Daily 9:00 AM - 3:30 AM",
+      "google_maps_url": "https://maps.google.com/?q=32.5305,35.8572"
+    },
+    {
+      "id": "hashimi_st",
+      "name_ar": "فرع شارع الهاشمي",
+      "name_en": "Al-Hashimi Street Branch",
+      "city": "Irbid",
+      "address_ar": "شارع الهاشمي - شرق مخابز نبيل باتجاه دوار الدرّة - إربد",
+      "address_en": "Al-Hashimi Street, East of Nabil Bakeries, Irbid",
+      "landmark": "East of Nabil Bakeries / Al-Durra Circle",
+      "phones": ["0787099920", "0798544448"],
+      "whatsapp": "+962787099920",
+      "coordinates": {
+        "lat": 32.5562,
+        "lng": 35.8495
+      },
+      "hours_ar": "يومياً من 8:00 صباحاً حتى 4:00 فجراً",
+      "hours_en": "Daily 8:00 AM - 4:00 AM",
+      "google_maps_url": "https://maps.google.com/?q=32.5562,35.8495"
+    }
+  ],
+  "delivery_options": [
+    {
+      "name_ar": "توصيل مباشر عبر الواتساب (أسرع وأوفر)",
+      "name_en": "Direct WhatsApp Fast Delivery",
+      "type": "whatsapp",
+      "highlight": true
+    },
+    {
+      "name_ar": "تطبيق طلبات الأردن (Talabat)",
+      "name_en": "Talabat Jordan",
+      "type": "aggregator",
+      "url": "https://www.talabat.com/jordan"
+    },
+    {
+      "name_ar": "تطبيق كريم ناو (Careem)",
+      "name_en": "Careem Food",
+      "type": "aggregator",
+      "url": "https://www.careem.com/"
+    }
+  ]
+}

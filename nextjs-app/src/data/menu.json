@@ -1,0 +1,381 @@
+{
+  "categories": [
+    {
+      "id": "wajbat_arabi",
+      "name_ar": "وجبات عربي وبوكسات",
+      "name_en": "Arabic Meal Boxes",
+      "icon": "box",
+      "description_ar": "وجبات مقطعة بخبز الصاج المحمص مع البطاطا الذهبية والمثومة والمخللات",
+      "description_en": "Toasted Saj shawarma sliced bites served with seasoned fries, garlic toum, and pickles",
+      "items": [
+        {
+          "id": "wajba_arabi_reg",
+          "name_ar": "وجبة عربي عادي (10 قطع)",
+          "name_en": "Classic Arabic Meal (10 Pcs)",
+          "price": 2.35,
+          "description_ar": "10 قطع شاورما دجاج صاج مقرمشة مع سيرفيس بطاطا مقلية، مثومة شاورمجي، ومخلل خيار ولفت.",
+          "description_en": "10 sliced chicken shawarma saj bites with golden fries, signature toum, and crunchy pickles.",
+          "badge_ar": "الأكثر طلباً 🔥",
+          "badge_en": "Best Seller 🔥",
+          "popular": true,
+          "image": "/images/menu/wajba_arabi_classic.webp",
+          "options": ["دجاج (Chicken)", "لحم (Beef) +0.40 د.أ", "مكس (Mixed) +0.40 د.أ"]
+        },
+        {
+          "id": "wajba_arabi_sup",
+          "name_ar": "وجبة عربي سوبر (14 قطعة)",
+          "name_en": "Super Arabic Meal (14 Pcs)",
+          "price": 3.00,
+          "description_ar": "14 قطعة شاورما صاج محشوة بكرم، بطاطا وفيرة، علبتين مثومة، صوص شاورمجي الخاص ومخللات.",
+          "description_en": "14 generous shawarma saj pieces with large fries, double garlic sauce, signature dip, and pickles.",
+          "badge_ar": "قيمة ممتازة ⭐",
+          "badge_en": "Top Value ⭐",
+          "popular": true,
+          "image": "/images/menu/wajba_arabi_super.webp",
+          "options": ["دجاج (Chicken)", "لحم (Beef) +0.50 د.أ", "مكس (Mixed) +0.50 د.أ"]
+        },
+        {
+          "id": "wajba_arabi_dbl",
+          "name_ar": "وجبة عربي دبل (20 قطعة)",
+          "name_en": "Double Arabic Meal (20 Pcs)",
+          "price": 4.00,
+          "description_ar": "ساندويشين سوبر مقطعين 20 قطعة مع سيرفيس بطاطا كبير، مثومة كلاسيك، مثومة شطة، ومخلل.",
+          "description_en": "2 large shawarma rolls cut into 20 pieces with mega fries, regular & spicy toum dips, and pickles.",
+          "badge_ar": "للأكيلة 👑",
+          "badge_en": "King Size 👑",
+          "popular": true,
+          "image": "/images/menu/wajba_arabi_double.webp",
+          "options": ["دجاج (Chicken)", "لحم (Beef) +0.60 د.أ", "مكس (Mixed) +0.60 د.أ"]
+        },
+        {
+          "id": "wajba_arabi_cheese",
+          "name_ar": "وجبة عربي شاورمجي مع جبنة ودبس رمان",
+          "name_en": "Cheese & Pomegranate Arabic Meal",
+          "price": 2.70,
+          "description_ar": "قطع شاورما عربي محشوة بموزاريلا ذائبة ومحمصة على الجريل مع لمسة دبس رمان حامض حلو.",
+          "description_en": "Melted mozzarella-stuffed shawarma bites glazed with tart pomegranate molasses.",
+          "badge_ar": "خاص بالشيف ✨",
+          "badge_en": "Chef Specialty ✨",
+          "popular": false,
+          "image": "/images/menu/wajba_arabi_cheese.webp",
+          "options": ["دجاج (Chicken)", "لحم (Beef) +0.40 د.أ"]
+        },
+        {
+          "id": "wajba_italiano",
+          "name_ar": "وجبة شاورما إيطالي مقرمشة",
+          "name_en": "Italiano Crunchy Shawarma Meal",
+          "price": 3.45,
+          "description_ar": "خبز إيطالي محمص غني بخلطة الشاورما والموزاريلا والبهارات الإيطالية مع البطاطا والصوصات.",
+          "description_en": "Toasted Italian bread loaded with spiced shawarma, melted mozzarella, and herb seasoning.",
+          "badge_ar": "مميز وجديد 🆕",
+          "badge_en": "Specialty 🆕",
+          "popular": true,
+          "image": "/images/menu/wajba_italiano.webp",
+          "options": ["دجاج (Chicken)", "لحم (Beef) +0.50 د.أ"]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name_ar": "سندويشات صاج وكعك",
+      "name_en": "Sandwiches & Rolls",
+      "icon": "sandwich",
+      "description_ar": "سندويشات شاورما ملفوفة بخبز الصاج أو كعك السمسم الطازج",
+      "description_en": "Freshly rolled shawarma wraps in Saj or sesame Ka'ak bread",
+      "items": [
+        {
+          "id": "shw_chk_reg",
+          "name_ar": "ساندويش شاورما دجاج عادي (صاج)",
+          "name_en": "Regular Chicken Saj Sandwich",
+          "price": 0.90,
+          "description_ar": "شاورما دجاج متبلة بخبز الصاج المحمص مع الثومية ومخلل الخيار.",
+          "description_en": "Seasoned chicken shawarma wrap in toasted saj with garlic sauce and pickles.",
+          "badge_ar": "كلاسيك 🌯",
+          "badge_en": "Classic 🌯",
+          "popular": true,
+          "image": "/images/menu/sandwich_chicken_reg.webp"
+        },
+        {
+          "id": "shw_chk_sup",
+          "name_ar": "ساندويش شاورما دجاج سوبر (صاج)",
+          "name_en": "Super Chicken Saj Sandwich",
+          "price": 1.50,
+          "description_ar": "ساندويش حجم كبير غني بقطع الشاورما المحمرة والمثومة والمخلل المقرمش.",
+          "description_en": "Extra-large chicken shawarma roll packed with crispy rotisserie cuts and toum.",
+          "badge_ar": "الأكثر مبيعاً 🔥",
+          "badge_en": "Top Seller 🔥",
+          "popular": true,
+          "image": "/images/menu/sandwich_chicken_super.webp"
+        },
+        {
+          "id": "shw_beef_reg",
+          "name_ar": "ساندويش شاورما لحم عجل عادي",
+          "name_en": "Regular Beef Shawarma Sandwich",
+          "price": 1.00,
+          "description_ar": "شاورما لحم عجل متبلة مع صوص الطحينية، بصل بالسماق، بقدونس وطماطم طازجة.",
+          "description_en": "Tender spiced beef shawarma with tarator tahini sauce, sumac onions, and parsley.",
+          "badge_ar": "لحم بلدي 🥩",
+          "badge_en": "Prime Beef 🥩",
+          "popular": false,
+          "image": "/images/menu/sandwich_beef_reg.webp"
+        },
+        {
+          "id": "shw_beef_sup",
+          "name_ar": "ساندويش شاورما لحم عجل سوبر",
+          "name_en": "Super Beef Shawarma Sandwich",
+          "price": 1.65,
+          "description_ar": "ساندويش لحم حجم كبير محمص مع طحينية غنية ومخلل وخضار بيواز.",
+          "description_en": "Super-sized beef shawarma wrap loaded with seasoned beef and luscious tahini.",
+          "badge_ar": "سوبر لحم 🥩",
+          "badge_en": "Super Beef 🥩",
+          "popular": true,
+          "image": "/images/menu/sandwich_beef_super.webp"
+        },
+        {
+          "id": "shw_kaak_special",
+          "name_ar": "كعكة شاورمجي بالسمسم مع الجبنة",
+          "name_en": "Shawermaji Sesame Ka'akeh with Cheese",
+          "price": 1.60,
+          "description_ar": "كعك مقرمش بالسمسم محشو بشاورما الدجاج، الجبنة الذائبة، وكريم الثوم.",
+          "description_en": "Crunchy Jordanian sesame bread stuffed with chicken shawarma, melted cheese, and toum.",
+          "badge_ar": "توقيع شاورمجي ⭐",
+          "badge_en": "Signature ⭐",
+          "popular": true,
+          "image": "/images/menu/sandwich_kaak.webp"
+        }
+      ]
+    },
+    {
+      "id": "family_sdoor",
+      "name_ar": "سدور العيلة والجمعات",
+      "name_en": "Family Platters & Sdoor",
+      "icon": "users",
+      "description_ar": "سدور شاورما كبيرة ومثالية لجمعات العائلة والشباب والمناسبات",
+      "description_en": "Grand feast platters with sliced shawarma rolls, colossal fries, and multi-dip trays",
+      "items": [
+        {
+          "id": "sder_3_person",
+          "name_ar": "سدر شاورما عائلي (3 أشخاص)",
+          "name_en": "Family Shawarma Platter (3 Persons)",
+          "price": 6.90,
+          "description_ar": "3 ساندويشات كبيرة مقطعة مع جبل بطاطا، 3 علب مثومة، مخللات، وكاتشب.",
+          "description_en": "3 large shawarma rolls sliced over crispy fries, with 3 toum dips and pickles.",
+          "badge_ar": "وجبة 3 أشخاص 👨‍👩‍👧",
+          "badge_en": "Feeds 3 👨‍👩‍👧",
+          "popular": true,
+          "image": "/images/menu/sder_family_3.webp"
+        },
+        {
+          "id": "sder_5_person",
+          "name_ar": "سدر شاورماجي العائلي (5 أشخاص)",
+          "name_en": "Shawermaji Family Sder (5 Persons)",
+          "price": 11.30,
+          "description_ar": "5 ساندويشات كبيرة مقطعة، بطاطا مقلية وفيرة، 5 علب صوصات متنوعة (مثومة، حارة)، ومخلل مشكل.",
+          "description_en": "5 large sliced shawarma rolls with huge fries mountain, 5 mixed dips, and pickles.",
+          "badge_ar": "الأكثر طلباً للعائلات 🏆",
+          "badge_en": "Family #1 Choice 🏆",
+          "popular": true,
+          "image": "/images/menu/sder_family_5.webp"
+        },
+        {
+          "id": "sder_8_person",
+          "name_ar": "سدر اللمة والمناسبات (8 أشخاص)",
+          "name_en": "Gathering Feast Sder (8 Persons)",
+          "price": 17.90,
+          "description_ar": "8 ساندويشات شاورما سوبر مقطعة مع سرفيس بطاطا عملاق وتشكيلة صوصات ومخللات كاملة.",
+          "description_en": "8 super shawarma rolls sliced with giant fries tray, toum, shatta, and mixed pickles.",
+          "badge_ar": "جمعات الشباب 🎉",
+          "badge_en": "Gathering Feast 🎉",
+          "popular": false,
+          "image": "/images/menu/sder_gathering_8.webp"
+        },
+        {
+          "id": "sder_10_person",
+          "name_ar": "سدر شاورماجي الملكي (10 أشخاص)",
+          "name_en": "Royal Mega Feast Sder (10 Persons)",
+          "price": 22.40,
+          "description_ar": "10 ساندويشات سوبر مقطعة، صواني بطاطا ذهبية، 10 علب مثومة وصوصات شاورمجي ومخلل بلدي.",
+          "description_en": "10 super sliced wraps with immense seasoned fries spread, 10 garlic sauces, and condiments.",
+          "badge_ar": "الملكي 👑",
+          "badge_en": "Royal Mega Deal 👑",
+          "popular": true,
+          "image": "/images/menu/sder_royal_10.webp"
+        }
+      ]
+    },
+    {
+      "id": "zinger_crispy",
+      "name_ar": "سناكات وزنجر",
+      "name_en": "Zinger & Snacks",
+      "icon": "flame",
+      "description_ar": "صدور دجاج زنجر مقرمشة وتندرز متبلة",
+      "description_en": "Crispy golden fried chicken tenders and loaded zinger sandwiches",
+      "items": [
+        {
+          "id": "zinger_shrak",
+          "name_ar": "ساندويش زنجر صاج سوبر",
+          "name_en": "Zinger Saj Wrap Super",
+          "price": 2.00,
+          "description_ar": "قطع صدور دجاج زنجر مقرمشة مع شريحة جبنة، خس طازج وصوص مايونيز بخبز الصاج المحمص.",
+          "description_en": "Crispy fried zinger chicken fillet with cheddar cheese, crisp lettuce, and mayo in toasted saj.",
+          "badge_ar": "مقرمش وسبايسي 🌶️",
+          "badge_en": "Crispy & Spicy 🌶️",
+          "popular": true,
+          "image": "/images/menu/zinger_wrap.webp"
+        },
+        {
+          "id": "zinger_meal",
+          "name_ar": "وجبة زنجر عربي سوبر",
+          "name_en": "Zinger Arabic Style Meal",
+          "price": 3.25,
+          "description_ar": "ساندويش زنجر كبير مقطع مع بطاطا مقلية مقرمشة، سلطة كول سلو ومثومة ومخلل.",
+          "description_en": "Sliced zinger wrap meal served with crunchy fries, creamy coleslaw, toum, and pickles.",
+          "badge_ar": "وجبة كاملة 🍟",
+          "badge_en": "Full Meal 🍟",
+          "popular": true,
+          "image": "/images/menu/zinger_meal.webp"
+        }
+      ]
+    },
+    {
+      "id": "sides_sauces",
+      "name_ar": "المقبلات والصلصات",
+      "name_en": "Sides & Sauces",
+      "icon": "sparkles",
+      "description_ar": "بطاطا مقلية مقرمشة، مثومة أصلية، ومخللات بلدية",
+      "description_en": "Golden fries, signature whipped garlic toum, and artisan pickles",
+      "items": [
+        {
+          "id": "side_fries_small",
+          "name_ar": "علبة بطاطا مقلية صغيرة",
+          "name_en": "Small Seasoned Fries",
+          "price": 0.80,
+          "description_ar": "أصابع بطاطا مقلية ذهبية ومقرمشة مع بهارات شاورمجي الخاصة.",
+          "description_en": "Crispy seasoned golden French fries with house seasoning.",
+          "badge_ar": "مقرمش 🍟",
+          "badge_en": "Crispy 🍟",
+          "popular": false,
+          "image": "/images/menu/side_fries.webp"
+        },
+        {
+          "id": "side_fries_large",
+          "name_ar": "علبة بطاطا مقلية عائلية كبيرة",
+          "name_en": "Large Family French Fries",
+          "price": 1.60,
+          "description_ar": "حجم عائلي وفير من أصابع البطاطا المقلية المقرمشة الساخنة.",
+          "description_en": "Jumbo size portion of hot crunchy fries for sharing.",
+          "badge_ar": "للمشاركة 🍟",
+          "badge_en": "Shareable 🍟",
+          "popular": true,
+          "image": "/images/menu/side_fries_large.webp"
+        },
+        {
+          "id": "sauce_toum_reg",
+          "name_ar": "علبة مثومة شاورمجي الأصلية",
+          "name_en": "Original Garlic Toum Dip",
+          "price": 0.25,
+          "description_ar": "صلصة الثوم الكريمية المخفوقة المحضرة طازجة يومياً على الطريقة الأصلية.",
+          "description_en": "Signature whipped velvet garlic toum made fresh daily.",
+          "badge_ar": "أساسي 🧄",
+          "badge_en": "Essential 🧄",
+          "popular": true,
+          "image": "/images/menu/sauce_toum.webp"
+        },
+        {
+          "id": "sauce_toum_spicy",
+          "name_ar": "علبة مثومة حارة بالشطة",
+          "name_en": "Spicy Shatta Toum Dip",
+          "price": 0.25,
+          "description_ar": "مثومة كريمية متبلة بالشطة الحمراء الحارة لعشاق اللسعة الحارة.",
+          "description_en": "Creamy garlic toum infused with fiery Levantine red pepper shatta.",
+          "badge_ar": "حار نار 🌶️",
+          "badge_en": "Spicy 🌶️",
+          "popular": true,
+          "image": "/images/menu/sauce_spicy_toum.webp"
+        },
+        {
+          "id": "sauce_pomegranate",
+          "name_ar": "علبة دبس رمان مركز",
+          "name_en": "Pomegranate Molasses Dip",
+          "price": 0.25,
+          "description_ar": "دبس رمان نقي بطعم حامض وحلو يضفي نكهة لا تقاوم للشاورما.",
+          "description_en": "Pure tart and sweet pomegranate reduction dip.",
+          "badge_ar": "حامض حلو 🍇",
+          "badge_en": "Sweet & Sour 🍇",
+          "popular": false,
+          "image": "/images/menu/sauce_pomegranate.webp"
+        },
+        {
+          "id": "side_pickles",
+          "name_ar": "علبة مخلل بلدي مشكل",
+          "name_en": "Mixed Artisan Pickles",
+          "price": 0.35,
+          "description_ar": "تشكيلة مخلل خيار مقرمش ولفت بلدي أحمر مخلل على الأصول.",
+          "description_en": "Crunchy pickled cucumbers and wild pickled turnips in vinegar brine.",
+          "badge_ar": "بلدي 🥒",
+          "badge_en": "Artisan 🥒",
+          "popular": false,
+          "image": "/images/menu/side_pickles.webp"
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "name_ar": "المشروبات والمرطبات",
+      "name_en": "Beverages & Drinks",
+      "icon": "cup",
+      "description_ar": "مشروبات غازية باردة، عيران بلدي ومياه معدنية",
+      "description_en": "Chilled soft drinks, traditional cold ayran yogurt, and mineral water",
+      "items": [
+        {
+          "id": "bev_pepsi_can",
+          "name_ar": "مشروب غازي كانز (بيبسي / سفن / ميرندا)",
+          "name_en": "Soft Drink Can 330ml",
+          "price": 0.50,
+          "description_ar": "كانز 330 مل مثلجة حسب اختيارك (بيبسي، دايت، سفن أب، ميرندا).",
+          "description_en": "Chilled 330ml soda can of your choice.",
+          "badge_ar": "بارد 🥤",
+          "badge_en": "Chilled 🥤",
+          "popular": true,
+          "image": "/images/menu/bev_pepsi.webp"
+        },
+        {
+          "id": "bev_ayran",
+          "name_ar": "لبن شنينة / عيران بلدي بارد",
+          "name_en": "Fresh Cold Ayran Yogurt",
+          "price": 0.50,
+          "description_ar": "لبن عيران بلدي مملح ومثلج، الرفيق الأفضل لوجبة الشاورما.",
+          "description_en": "Traditional salted cold yogurt drink pairing with shawarma.",
+          "badge_ar": "طبيعي 🥛",
+          "badge_en": "Natural 🥛",
+          "popular": true,
+          "image": "/images/menu/bev_ayran.webp"
+        },
+        {
+          "id": "bev_soda_liter",
+          "name_ar": "مشروب غازي عائلي 1.5 لتر",
+          "name_en": "Family Soda Bottle (1.5L)",
+          "price": 1.25,
+          "description_ar": "عبوة عائلية كبيرة مثلجة تكفي 4-6 أشخاص ومناسبة للسدور.",
+          "description_en": "Large 1.5-liter family size soda bottle.",
+          "badge_ar": "عائلي 🍾",
+          "badge_en": "Family Size 🍾",
+          "popular": false,
+          "image": "/images/menu/bev_liter.webp"
+        },
+        {
+          "id": "bev_water",
+          "name_ar": "مياه معدنية طبيعية 500 مل",
+          "name_en": "Mineral Water (500ml)",
+          "price": 0.25,
+          "description_ar": "مياه شرب معدنية نقية مثلجة.",
+          "description_en": "Chilled pure bottled mineral water.",
+          "badge_ar": "نقي 💧",
+          "badge_en": "Pure 💧",
+          "popular": false,
+          "image": "/images/menu/bev_water.webp"
+        }
+      ]
+    }
+  ]
+}

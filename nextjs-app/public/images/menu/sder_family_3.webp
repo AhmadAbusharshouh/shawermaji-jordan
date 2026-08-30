@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad_sder_f" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE57F" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#C2185B" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="glow_sder_f" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFE57F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="600" height="400" rx="16" fill="#18181B"/>
+  <rect x="12" y="12" width="576" height="376" rx="12" fill="url(#grad_sder_f)"/>
+  <circle cx="300" cy="170" r="130" fill="url(#glow_sder_f)"/>
+  
+  <!-- Food Icon Silhouette -->
+  <g transform="translate(300, 160)" text-anchor="middle">
+    <circle cx="0" cy="0" r="64" fill="#FFFFFF" fill-opacity="0.9" stroke="#C2185B" stroke-width="3"/>
+    <text y="14" font-size="46" text-anchor="middle">🌯</text>
+  </g>
+  
+  <!-- Food Item Title in Arabic -->
+  <text x="300" y="275" font-family="'Cairo', 'Segoe UI', sans-serif" font-weight="800" font-size="28" fill="#18181B" text-anchor="middle">
+    سدر عائلي 3 أشخاص
+  </text>
+  
+  <!-- Subtitle / Description -->
+  <text x="300" y="315" font-family="'Tajawal', 'Segoe UI', sans-serif" font-weight="600" font-size="16" fill="#374151" text-anchor="middle">
+    3 ساندويشات كبيرة مقطعة + بطاطا ومثومة
+  </text>
+  
+  <!-- Top Badge Tag -->
+  <rect x="200" y="32" width="200" height="32" rx="16" fill="#C2185B"/>
+  <text x="300" y="53" font-family="'Cairo', sans-serif" font-weight="700" font-size="13" fill="#FFFFFF" text-anchor="middle">
+    شاورمجي • Shawermaji
+  </text>
+</svg>
